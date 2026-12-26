@@ -9,8 +9,6 @@ demo_icp_pcds = o3d.data.DemoICPPointClouds()
 source = o3d.io.read_point_cloud(demo_icp_pcds.paths[0])
 target = o3d.io.read_point_cloud(demo_icp_pcds.paths[1])
 
-kitti_source = o3d.io.read_point_cloud('./Task2/kitti_frame1.pcd')
-kitti_target = o3d.io.read_point_cloud('./Task2/kitti_frame2.pcd')
 
 
 def findCorrespondances(src,dst):
